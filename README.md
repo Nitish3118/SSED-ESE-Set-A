@@ -1,4 +1,3 @@
-cat > README.md <<'EOF'
 # Online Bookstore — Kubernetes Deployment and Monitoring
 
 ## Student Details
@@ -430,4 +429,3 @@ https://github.com/Nitish3118/SSED-ESE-Set-A
 Developer: Nitish Sablok
 
 University Roll Number: 2400291520163
-EOF
